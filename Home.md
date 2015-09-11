@@ -14,6 +14,7 @@ I have selected these files in order to test queries:
 
 
 ### # Test 1 : Try to recover a PatientID whith a PatientName = 'jm'
+We have to see '888'
 
 In the shell:
 
