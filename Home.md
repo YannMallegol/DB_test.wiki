@@ -55,8 +55,17 @@ Out[13]: [<Series: MPRAGE_p2_1mm_iso (do reformats)>, <Series: DIFFUSION_HighRes
 Test 4 : OK
 
 
+### Test 5 : try to recover all Series which Modality='MR' and SeriesNumber=39
+We have to see: Series: 'T2_SPACE_1.0_iso'
 
-### Test 5 : try to recover patients that who have 20<PatientAge<30.
+
+In [16]: Series.objects.filter(Modality='MR',SeriesNumber=39)
+Out[16]: [<Series: T2_SPACE_1.0_iso>]
+
+Test 5 : OK
+
+
+### Test 6 : try to recover patients that who have 20<PatientAge<30.
 We have to see 'JW_Test' and 'SAX_CBTNT_23'.
 
 
