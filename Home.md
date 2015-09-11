@@ -36,8 +36,8 @@ Out[3]: [<Patient: dfbd6f118c17603317e61815ef94847c>, <Patient: JW_Test>, <Patie
 Test 2 : OK
 
 
-### Test 3 : Try to recover a Study of a Patient who has PatientID='4414962'
-We have to see the StudyDescription='MR-Brain w/o Contrast'
+### Test 3 : Try to recover all Studies of a Patient who has PatientID='4414962'
+We have to see the StudyDescription='MR-Brain w/o Contrast'because there is just one Study for this patient in the .dcm files.
 
 In [12]: Study.objects.filter(patient__PatientID='4414962')
 Out[12]: [<Study: MR-Brain w/o Contrast>]
@@ -45,7 +45,7 @@ Out[12]: [<Study: MR-Brain w/o Contrast>]
 Test 3 : OK
 
 
-### Test 4: Try to recover all series of a patient who has PatientID='4414962'
+### Test 4: Try to recover all Series of a patient who has PatientID='4414962'
 We have to see 'MPRAGE_p2_1mm_iso (do reformats)' and 'Series: DIFFUSION_HighRes'
 
 In [13]: Series.objects.filter(study__patient__PatientID='4414962')
