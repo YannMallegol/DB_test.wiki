@@ -65,7 +65,7 @@ Out[16]: [<Series: T2_SPACE_1.0_iso>]
 Test 5 : OK
 
 
-### Test 6 : try to recover patients that who have 20<PatientAge<30.
+### Test 6 : try to recover patients that he has 20<PatientAge<30.
 We have to see 'JW_Test' and 'SAX_CBTNT_23'.
 
 
