@@ -69,6 +69,15 @@ Test 5 : OK
 We have to see 'JW_Test' and 'SAX_CBTNT_23'.
 
 
+### Test 7 : try to recover all the Series that contains 'DIFFUSION'
+
+In [16]: Series.objects.filter(SeriesDescription__icontains="DIFFUSION")
+Out[16]: [<Series: DIFFUSION_HighRes_FA>, <Series: DIFFUSION_HighRes>] 
+
+test 7 : OK
+
+
+
 
 
 
