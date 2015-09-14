@@ -80,7 +80,7 @@ test 7 : OK
 
 
 
-
+For more information about queries : https://docs.djangoproject.com/en/1.8/topics/db/queries/
 
 
 
