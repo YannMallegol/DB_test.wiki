@@ -37,6 +37,18 @@ If you want to add another filter:
 
 `Series.objects.filter(SeriesDescription__contains='DIFFUSION',SeriesNumber='10')`
 
+If you want to exclude some information:
+
+`list(Series.objects.exclude(SeriesDescription__contains='MR'))` return all Series that don't contains MR in their 'SeriesDescription'.
+
+If you know that there is only one result:
+
+`Patient.objects.get(PatientID__contains='468491')`
+
+
+
+
+
 
 ### It possible to use the relation between table :
 
@@ -60,7 +72,9 @@ if you want to see all results:
 
 `q=Patient.objects.filter(PatientAge='005Y')`
 
-`print(q)` to see the result of these two filters (`list(q)` if there are lost of results)
+`print(q)` to see the result of these two filters (`list(q)` if there are lots of results)
+
+
 
 
 
