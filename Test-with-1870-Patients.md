@@ -46,6 +46,12 @@ Most of queries have the same architecture : `TableName.objetcs.filter(attribute
 `Patient.objects.get(PatientID__contains='468491')`
 
 
+### Find all Patients with exactly a given series
+
+```
+q = Patient.objects.filter(study__series__SeriesDescription='DIFFUSION_HighRes')
+```
+
 
 
 
