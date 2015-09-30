@@ -11,7 +11,7 @@ Before making queries, it needed to import tables in the shell.
 
 ## make queries
 
-Most of queries have the same architecture : `TableName.objetcs.filter(attributes='')`
+Most of queries have the same architecture : `TableName.objetcs.filter(attribute='')`
 
 ### examples of queries : 
 
