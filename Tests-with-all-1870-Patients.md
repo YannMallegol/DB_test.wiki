@@ -25,23 +25,23 @@ Most of queries have the same architecture : `TableName.objetcs.filter(attribute
 
 `Patient.objects.filter(PatientAge='007Y',PatientSex='F')` return all patients who have these two characteristics.
 
-if you can see all results in the shell, use `list()`:
+### if you can see all results in the shell, use `list()`:
 
 `list(Patient.objects.filter(PatientAge='007Y'))`
 
-if you want to see all Series that contain 'DIFFUSION' in their table:
+### if you want to see all Series that contain 'DIFFUSION' in their table:
 
 `Series.objects.filter(SeriesDescription__contains='DIFFUSION')`
 
-If you want to add another filter:
+### If you want to add another filter:
 
 `Series.objects.filter(SeriesDescription__contains='DIFFUSION',SeriesNumber='10')`
 
-If you want to exclude some information:
+### If you want to exclude some information:
 
 `list(Series.objects.exclude(SeriesDescription__contains='MR'))` return all Series that don't contains MR in their 'SeriesDescription'.
 
-If you know that there is only one result:
+### If you know that there is only one result:
 
 `Patient.objects.get(PatientID__contains='468491')`
 
@@ -56,11 +56,11 @@ If you know that there is only one result:
 
 'patient' is the name of the table and 'PatientID' an attribute of the patient table.
 
-If you want to see all series of a patient you just have to add the 'study' in the filter:
+### If you want to see all series of a patient you just have to add the 'study' in the filter:
 
 `Series.objects.filter(study__patient__PatientID='')`
 
-if you want to see all results:
+``if you want to see all results:
 
 `list(Series.objects.filter(study__patient__PatientID='4684913'))`
 
