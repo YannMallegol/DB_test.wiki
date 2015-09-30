@@ -29,7 +29,7 @@ Most of queries have the same architecture : `TableName.objetcs.filter(attribute
 
 `list(Patient.objects.filter(PatientAge='007Y'))`
 
-### if you want to see all Series that contain 'DIFFUSION' in their table:
+### if you want to see all Series that contain 'DIFFUSION' in their table, use `__contains`:
 
 `Series.objects.filter(SeriesDescription__contains='DIFFUSION')`
 
@@ -50,7 +50,7 @@ Most of queries have the same architecture : `TableName.objetcs.filter(attribute
 
 
 
-### It possible to use the relation between table :
+### It possible to use the relation between table, use `__` :
 
 `Study.objects.filter(patient__PatientID='')`  This query return all studies of this patient.
 
