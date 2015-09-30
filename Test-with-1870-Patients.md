@@ -3,7 +3,8 @@
 **This must all be using Python3**
 
 ```
-cd /neuro/users/nicolas.charlet/......
+cd /neuro/users/nicolas.charlet/CodeYann/Database/python_test/mysite
+
 ```
 
 `manage.py shell` 
