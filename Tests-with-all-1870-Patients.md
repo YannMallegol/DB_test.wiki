@@ -37,11 +37,11 @@ Most of queries have the same architecture : `TableName.objetcs.filter(attribute
 
 `Series.objects.filter(SeriesDescription__contains='DIFFUSION',SeriesNumber='10')`
 
-### If you want to exclude some information:
+### If you want to exclude some information, use `exclude()`:
 
 `list(Series.objects.exclude(SeriesDescription__contains='MR'))` return all Series that don't contains MR in their 'SeriesDescription'.
 
-### If you know that there is only one result:
+### If you know that there is only one result, use `get()`:
 
 `Patient.objects.get(PatientID__contains='468491')`
 
