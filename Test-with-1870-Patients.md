@@ -1,5 +1,7 @@
 ## First step: open the shell
 
+**This must all be using Python3**
+
 ```
 cd /neuro/users/nicolas.charlet/......
 ```
