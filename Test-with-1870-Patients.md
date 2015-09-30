@@ -1,5 +1,8 @@
-## First tep: open the shell
+## First step: open the shell
 
+```
+cd /neuro/users/nicolas.charlet/......
+```
 
 `manage.py shell` 
 
